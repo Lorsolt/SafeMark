@@ -21,3 +21,10 @@ body {
   font-weight: 700;
   font-style: bold;
 }
+ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 0.9375rem;
+  margin: 1.75rem 18.75rem 4.375rem 18.75rem;
+}
