@@ -9,6 +9,36 @@ body {
   scroll-behavior: smooth;
 }
 
+h1 {
+  font-size: 3.875rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+.button--gradient {
+  color: linear-gradient(#6C5CE7, #21C4A5);
+}
+
+.button__form {
+  border: 0.0625rem;
+  border-radius: 0.875rem;
+  padding: 0.625rem 0.875rem;
+}
+
+.span--strong {
+  color: #21C4A5;
+}
+
+ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 0.9375rem;
+  margin: 1.75rem 18.75rem 4.375rem 18.75rem;
+}
+
 @font-face {
   font-family: "Inter-Regular";
   src: url("/fonts/Inter-Regular.woff2") format("woff2");
@@ -20,11 +50,4 @@ body {
   src: url("/fonts/Inter-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: bold;
-}
-ul {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  gap: 0.9375rem;
-  margin: 1.75rem 18.75rem 4.375rem 18.75rem;
 }
