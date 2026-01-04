@@ -1,16 +1,27 @@
 html
 	background-image: linear-gradient(#000E28, #034D97)
-	min-height: 100vh
+	scroll-behavior: smooth
 	margin: 0
 
 body
+	overflow-y: scroll
+	height: 100%
 	scroll-behavior: smooth
+	font-family: Inter-Regular, sans-serif
+	font-weight: 400
 
 h1
 	font-size: 3.875rem
+	color: #F0F4F8
 
 h2
 	font-size: 2.5rem
+	color: #F0F4F8
+
+.block__form--blurred
+	border: .0625rem
+	color: #FFFFFF
+	filter: blur(5px)
 
 .button--gradient
 	color: linear-gradient(#6C5CE7, #21C4A5)
@@ -22,3 +33,18 @@ h2
 
 .span--strong
 	color: #21C4A5
+
+.span__description
+	font-size: 1rem
+	color: #B8C2CC
+
+.full__screen__section
+	min-height: 100vh
+	display: flex
+	justify-content: center
+	align-items: center
+	opacity: 0
+	transition: all 0.85s ease
+
+.active
+	opacity: 1 !important
